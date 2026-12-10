@@ -4,8 +4,9 @@ Welcome to my self-learning repository for the **Programming Through Problem Sol
 
 ## Student Profile
 * **Name:** Rutik Samir Mohire
+* **Roll Number/ PRN:** 51
 * **Course:** Programming Through Problem Solving (PPS)
-* **Branch / Year:** First Year — Computer Science Engineering (CSE)
+* **Branch / Year:** First Year — Computer Science Engineering (CSE) A
 * **Academic Year:** 2026–2027
 * **Repository URL:** https://github.com/<your-username>/PPS-Self-Learning-Module
 
