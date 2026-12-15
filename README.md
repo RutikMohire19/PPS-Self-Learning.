@@ -8,7 +8,7 @@ Welcome to my self-learning repository for the **Programming Through Problem Sol
 * **Course:** Programming Through Problem Solving (PPS)
 * **Branch / Year:** First Year — Computer Science Engineering (CSE) A
 * **Academic Year:** 2026–2027
-* **Repository URL:** https://github.com/<your-username>/PPS-Self-Learning-Module
+* **Repository URL:** https://github.com/<RutikMohire19>/PPS-Self-Learning-Module
 
   ##Assignment Index
 
